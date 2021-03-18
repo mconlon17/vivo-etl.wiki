@@ -1,1 +1,1 @@
-(The VIVO Project)[http://vivoweb.org]
+[The VIVO Project](http://vivoweb.org)
