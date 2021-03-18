@@ -8,7 +8,7 @@ to JSON.
 
 When data comes in the form of TSV or CSV, use the utility `csv2json.py` to convert
 it to JSON.  For example, the command line below converts a file called 
-`enterprise.tsv` and produces a file `entprise.json`, ready for further processing.
+`enterprise.tsv` and produces a file `enterprise.json`, ready for further processing.
 
     python3 csv2json.py <enterprise.tsv >enterprise.json
 
